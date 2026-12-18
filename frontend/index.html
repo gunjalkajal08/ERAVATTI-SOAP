@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f5f1e8">
+    <title>
+      Eravatti Handmade Soap — Naturally Crafted
+    </title>
+    <meta name="description" content="Small-batch botanical soaps, naturally crafted with care.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20261218deploy">
+  </head>
+  <body>
+    <div class="announcement">
+      A little care for your everyday ritual
+    </div>
+    <header class="header">
+      <a class="brand" href="#home">
+        <img class="brand-logo" src="assets/eravatti-logo.png" alt="Eravatti Handmade Soap logo">
+        <span>
+          ERAVATTI
+          <small>
+            HANDMADE SOAP
+          </small>
+        </span>
+      </a>
+      <button class="mobile-menu" id="menu">
+        ☰
+      </button>
+      <nav id="nav">
+        <a href="#home">
+          Home
+        </a>
+        <a href="#shop">
+          Shop
+        </a>
+        
+        <a href="#contact">
+          Contact
+        </a>
+      </nav>
+      <div class="header-actions">
+        <button class="text-btn" id="accountBtn">
+          Sign in
+        </button>
+        <button class="text-btn" id="logoutBtn" style="display:none">
+          Sign out
+        </button>
+        <button class="icon-btn" data-page="wishlist">
+          ♡
+          <span id="wishCount">
+            0
+          </span>
+        </button>
+        <button class="icon-btn cart-icon" data-page="cart" aria-label="Open shopping cart">
+          🛒 Order Cart
+          <span id="cartCount">
+            0
+          </span>
+        </button>
+      </div>
+    </header>
+    <main id="app">
+    </main>
+    <footer>
+      <div class="footer-main">
+        <div>
+          <a class="brand light" href="#home">
+            <img class="brand-logo" src="assets/eravatti-logo.png" alt="Eravatti Handmade Soap logo">
+            <span>
+              ERAVATTI
+              <small>
+                HANDMADE SOAP
+              </small>
+            </span>
+          </a>
+          <p>
+            Small-batch soaps, made thoughtfully with botanical ingredients and a little everyday joy.
+          </p>
+        </div>
+        <div>
+          <h4>
+            Explore
+          </h4>
+          <a href="#shop">
+            Shop all soaps
+          </a>
+          <a href="#orders" data-page="orders">
+            My orders
+          </a>
+          <a href="#admin-login">
+            Admin login
+          </a>
+        </div>
+        <div id="contact" class="footer-contact">
+          <h4>Contact Eravatti</h4>
+          <p>We’d love to hear from you.</p>
+          <div class="contact-detail"><span>Call / WhatsApp</span><strong><a href="tel:+917798788806">7798788806</a> · <a href="https://wa.me/917798788806" target="_blank" rel="noopener noreferrer">WhatsApp</a></strong></div>
+          <div class="contact-detail"><span>Social media</span><strong><a class="instagram-link" href="https://www.instagram.com/rep.design/" target="_blank" rel="noopener noreferrer" aria-label="Instagram rep.design"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg> rep.design</a></strong></div>
+        </div>
+        <div class="newsletter">
+          <h4>
+            A softer inbox
+          </h4>
+          <p>
+            Get notes on new batches and simple rituals.
+          </p>
+          <form id="newsletter">
+            <input type="email" name="email" aria-label="Newsletter email address" placeholder="Your email address" required>
+            <button>
+              Join us →
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Eravatti Handmade Soap</span>
+        <span>Made with care in India</span>
+      </div>
+    </footer>
+    <div id="livePopups" class="live-popups">
+    </div>
+    <audio id="notificationSound" src="notification.wav" preload="auto">
+    </audio>
+    <div id="toast" class="toast">
+    </div>
+    <script src="app.js?v=20261218deploy">
+    </script>
+  </body>
+</html>

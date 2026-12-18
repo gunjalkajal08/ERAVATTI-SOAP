@@ -1,0 +1,10 @@
+.git
+.vercel
+**/.venv
+**/__pycache__
+**/*.pyc
+**/*.db
+**/*.sqlite*
+**/.env
+**/.env.*
+!**/.env.example
