@@ -2,6 +2,18 @@
 name = "eravatti-handmade-soap"
 version = "1.0.0"
 requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi==0.115.12",
+  "uvicorn[standard]==0.34.0",
+  "sqlalchemy==2.0.40",
+  "pydantic[email]==2.11.3",
+  "python-multipart==0.0.20",
+  "httpx==0.28.1",
+  "psycopg[binary]>=3.2,<4",
+]
+
+[tool.uv]
+package = false
 
 [tool.vercel]
 entrypoint = "app:app"
